@@ -1,0 +1,18 @@
+MOUSOM.OS PORTFOLIO — START HERE
+
+1. Extract the ZIP.
+2. Open the folder in VS Code.
+3. Open Terminal in VS Code.
+4. Run: npm install
+5. Run: npm run dev
+6. Open: http://localhost:3000
+7. Edit your details in: data\portfolio.ts
+8. Read DEPLOYMENT_GUIDE.md for GitHub and Vercel hosting.
+
+Important files:
+- data\portfolio.ts
+- app\page.tsx
+- app\globals.css
+- public\resume\Mousom_Koley_Resume.pdf
+
+The photograph is optional and is not shown in the current design.
