@@ -25,7 +25,7 @@ export const profile = {
   email: "koleymousom098@gmail.com",
   github: "https://github.com/Mousam098",
   linkedin: "https://www.linkedin.com/in/mousom-koley",
-  resume: "/resume/Mousom_Koley_Resume.pdf",
+  resume: "/resume/MOUSOM_OPTIMALRESUME.pdf",
   availability: "Open to entry-level AI/ML, Python and Data roles",
   preferredLocations: ["Kolkata", "Bengaluru", "Gurugram", "Noida", "Remote / Hybrid"],
 };
