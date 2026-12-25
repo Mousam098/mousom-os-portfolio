@@ -28,7 +28,7 @@ A particle field moves behind translucent panels as visitors scroll through the 
 
 ### Requirements
 
-- Node.js 20.x
+- Node.js 24.x
 - npm
 - Git
 - Visual Studio Code or another editor
