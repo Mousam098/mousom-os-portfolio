@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  icons: { icon: "/mark.svg" },
   title: "Mousom Koley | AI/ML & Python Software Engineer",
   description:
     "Interactive portfolio of Mousom Koley — AI/ML, Python software engineering, Generative AI, data analytics and intelligent application projects.",
