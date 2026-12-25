@@ -1,28 +1,10 @@
-# Mousom.OS — Interactive AI/ML Portfolio
+# Mousom.OS · Interactive portfolio
 
-A production-ready, one-page portfolio for **Mousom Koley**, positioned for:
+[Live portfolio](https://mousom-os-portfolio.vercel.app/) · [Résumé](public/resume/MOUSOM_OPTIMALRESUME.pdf) · [Homepage](app/page.tsx) · [Project data and interactions](public/portfolio.js)
 
-- AI/ML Software Engineer
-- Python Developer
-- Generative AI Developer
-- Data Analyst
-- Machine Learning Engineer
+Mousom Koley’s Next.js portfolio gives each project two views. Recruiter mode summarizes the problem and outcome. Developer mode shows how the implementation works.
 
-A particle field moves behind translucent panels as visitors scroll through the page. The homepage includes a pause control and respects reduced motion preferences. Recruiter and Developer views offer different project descriptions. Use Ctrl+K or Cmd+K to search.
-
-## Included portfolio content
-
-- Professional summary and target roles
-- Python-first technical stack
-- AI/ML, data analytics, database and AWS skills
-- Ten linked GitHub projects
-- Education and Anudip training
-- Leadership and hackathon activity
-- Completed-learning section
-- IBM/Oracle credential roadmap
-- Public email and phone contact
-- Downloadable PDF résumé
-- Optional professional photograph stored but not displayed
+The canvas animation runs behind translucent panels. Visitors can pause it or use their system’s reduced motion setting. Press **Ctrl+K** or **Cmd+K** to search, then select a project or section.
 
 ## Run locally
 
@@ -40,11 +22,7 @@ npm ci
 npm run dev
 ```
 
-Open:
-
-```text
-http://localhost:3000
-```
+Open [the development server](http://localhost:3000).
 
 ### Production checks
 
