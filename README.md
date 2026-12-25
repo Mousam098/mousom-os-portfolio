@@ -8,14 +8,14 @@ A production-ready, one-page portfolio for **Mousom Koley**, positioned for:
 - Data Analyst
 - Machine Learning Engineer
 
-The interface is intentionally original. It uses a cinematic dark visual system, glass panels, an animated neural canvas, a rotating intelligence core, project-card tilt, responsive motion, recruiter/developer modes, project filters and a `Ctrl + K` command palette.
+A particle field moves behind translucent panels as visitors scroll through the page. The homepage includes a pause control and respects reduced motion preferences. Recruiter and Developer views offer different project descriptions. Use Ctrl+K or Cmd+K to search.
 
 ## Included portfolio content
 
 - Professional summary and target roles
 - Python-first technical stack
 - AI/ML, data analytics, database and AWS skills
-- Seven linked GitHub projects
+- Ten linked GitHub projects
 - Education and Anudip training
 - Leadership and hackathon activity
 - Completed-learning section
@@ -28,7 +28,7 @@ The interface is intentionally original. It uses a cinematic dark visual system,
 
 ### Requirements
 
-- Node.js 20 or newer
+- Node.js 24.x
 - npm
 - Git
 - Visual Studio Code or another editor
@@ -36,7 +36,7 @@ The interface is intentionally original. It uses a cinematic dark visual system,
 ### Commands
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -54,49 +54,19 @@ npm run build
 npm start
 ```
 
-Both linting and the production build were successfully tested before delivery.
-
 ## Main files to edit
 
 | File | Purpose |
 |---|---|
-| `data/portfolio.ts` | Name, links, skills, projects, credentials, locations and timeline |
-| `app/page.tsx` | Page sections and interaction logic |
-| `app/globals.css` | Visual design, responsive behaviour and animation |
-| `public/resume/Mousom_Koley_Resume.pdf` | Downloadable résumé |
-| `public/profile/photo-optional.jpeg` | Optional photo, currently not shown |
+| `app/page.tsx` | Profile, navigation, links, skills, education, credentials and contact details |
+| `app/globals.css` | Glass effects, typography, responsive layouts and motion preferences |
+| `public/portfolio.js` | Project data, illustrations, filters, quick access, navigation and canvas animation |
+| `public/resume/MOUSOM_OPTIMALRESUME.pdf` | Downloadable résumé |
+| `public/mark.svg` | Monogram and site icon |
+| `public/fonts/` | DM Sans web fonts and license |
 
-## Updating a project
-
-Open `data/portfolio.ts`, locate the project and edit:
-
-```ts
-{
-  title: "Project name",
-  repo: "https://github.com/...",
-  recruiterSummary: "Business-facing description",
-  developerSummary: "Technical description",
-  impact: "Outcome or value",
-  stack: ["Python", "Streamlit"],
-  highlights: ["Feature one", "Feature two"]
-}
-```
-
-## Updating credentials
-
-The public site separates:
-
-- `credentials.completed`: learning already listed on the current résumé
-- `credentials.roadmap`: future IBM and Oracle targets
-
-Move an item from the roadmap into completed only after completing it. Credential IDs and verification links are intentionally not displayed in this version.
+Edit the `work` array in `public/portfolio.js` to update a project. Each record contains the title, category, recruiter summary, developer summary, technologies and GitHub repository name. A new project also needs a matching illustration and palette in `art()`. The previous components and `data/portfolio.ts` are no longer used by the homepage.
 
 ## Deployment
 
-Use the detailed guide in:
-
-```text
-DEPLOYMENT_GUIDE.md
-```
-
-The simplest free deployment is GitHub + Vercel.
+Check the Vercel preview on the feature branch before merging into the production branch. Test both project views, search, résumé download, mobile navigation and motion controls.
